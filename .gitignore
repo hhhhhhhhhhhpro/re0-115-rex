@@ -1,0 +1,10 @@
+dist/
+.env
+.env.*
+*cookie*.txt
+*cookie*.json
+credentials*
+*.log
+node_modules/
+__pycache__/
+.DS_Store
